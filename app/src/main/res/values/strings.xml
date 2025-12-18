@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A Gonosz Hármas</string>
+    <string name="game_title">A Gonosz Hármas</string>
+    <string name="game_subtitle">Aki 3-ast dob, az kiesik!</string>
+    <string name="player1_name_hint">1. Játékos neve</string>
+    <string name="player2_name_hint">2. Játékos neve</string>
+    <string name="start_game">Játék Indítása</string>
+    <string name="roll_dice">Dobás!</string>
+    <string name="new_game">Új Játék</string>
+    <string name="game_in_progress">Játék folyamatban</string>
+</resources>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <!-- Cím -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_title"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FF6B6B"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_subtitle"
+            android:textSize="16sp"
+            android:textColor="#FFD93D"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Játékos 1 név bekérése -->
+        <EditText
+            android:id="@+id/editTextPlayer1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/player1_name_hint"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#AAAAAA"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="15dp"
+            android:inputType="textPersonName"/>
+
+        <!-- Játékos 2 név bekérése -->
+        <EditText
+            android:id="@+id/editTextPlayer2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/player2_name_hint"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#AAAAAA"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp"
+            android:inputType="textPersonName"/>
+
+        <!-- Játék indítása gomb -->
+        <Button
+            android:id="@+id/btnStartGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/start_game"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:backgroundTint="#4ECCA3"
+            android:textColor="#1A1A2E"
+            android:padding="15dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Játék státusz -->
+        <TextView
+            android:id="@+id/tvGameStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_in_progress"
+            android:textSize="20sp"
+            android:textColor="#FFD93D"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp"/>
+        <!-- Dobókocka -->
+        <ImageView
+            android:id="@+id/imgDice"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/dice_1"
+            android:visibility="visible"
+            android:layout_marginBottom="20dp"
+            android:contentDescription="Dobókocka"/>
+
+        <!-- Játékos 1 adatok -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#16213E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/tvPlayer1Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Játékos 1"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#4ECCA3"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvPlayer1Score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pontszám: 0"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:visibility="gone"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/tvPlayer1Rolls"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dobások: 0/5"
+                android:textSize="16sp"
+                android:textColor="#AAAAAA"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnRollPlayer1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/roll_dice"
+                android:textSize="18sp"
+                android:backgroundTint="#4ECCA3"
+                android:textColor="#1A1A2E"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Játékos 2 adatok -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#16213E"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvPlayer2Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Játékos 2"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FF6B6B"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvPlayer2Score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pontszám: 0"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:visibility="gone"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/tvPlayer2Rolls"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dobások: 0/5"
+                android:textSize="16sp"
+                android:textColor="#AAAAAA"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnRollPlayer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/roll_dice"
+                android:textSize="18sp"
+                android:backgroundTint="#FF6B6B"
+                android:textColor="#FFFFFF"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Győztes kijelzése -->
+        <TextView
+            android:id="@+id/tvWinner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFD93D"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Új játék gomb -->
+        <Button
+            android:id="@+id/btnNewGame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/new_game"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD93D"
+            android:textColor="#1A1A2E"
+            android:padding="15dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</ScrollView>
